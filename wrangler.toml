@@ -18,6 +18,10 @@ class_name = "CrRoom"
 name = "CK"
 class_name = "CheckRoom"
 
+[[durable_objects.bindings]]
+name = "MB"
+class_name = "MicRoom"
+
 [[migrations]]
 tag = "v1"
 new_sqlite_classes = ["SpyRoom"]
@@ -33,6 +37,10 @@ new_sqlite_classes = ["CrRoom"]
 [[migrations]]
 tag = "v4"
 new_sqlite_classes = ["CheckRoom"]
+
+[[migrations]]
+tag = "v5"
+new_sqlite_classes = ["MicRoom"]
 
 [[r2_buckets]]
 binding = "MEDIA"
